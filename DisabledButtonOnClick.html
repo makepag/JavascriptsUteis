@@ -1,0 +1,14 @@
+<form method="post" asp-action="SuaAcao">
+    <button type="submit" class="btn btn-primary" id="btnSubmit">Enviar</button>
+</form>
+<script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const form = document.querySelector("form");
+            const button = document.getElementById("btnSubmit");
+
+            form.addEventListener("submit", function () {
+                button.disabled = true;
+                button.innerText = "Enviando..."; // opcional, para feedback visual
+            });
+        });
+    </script>
